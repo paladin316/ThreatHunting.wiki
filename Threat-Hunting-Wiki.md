@@ -1,6 +1,7 @@
+# ThreatHunting
+
 Welcome to the ThreatHunting wiki!
 
-# ThreatHunting
 This repo is where I store my Threat Hunting ideas/content
 
 Below are the use cases and file descriptions for the items in this repo:
