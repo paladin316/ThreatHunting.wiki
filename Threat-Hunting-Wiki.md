@@ -144,3 +144,10 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158066276-d5b0ddfb-a805-48fb-9f5f-e6273f2b4620.png)
+
+13. **Filename**: splunk_sysmon_T1053_SchTasks.txt
+   
+    **Description**: Splunk query designed to find scheduled tasks creation or change of existing tasks
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png)
