@@ -262,3 +262,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158470627-f576d59b-8331-4785-9ece-b5773eeb1e72.png)
     https://user-images.githubusercontent.com/15706462/158470627-f576d59b-8331-4785-9ece-b5773eeb1e72.png
+
+26. **Filename**: splunk_sysmon_T1223_htmlhelp.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution hh.exe for HTML Help files containing embedded payloads for malicious execution.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158472110-94e1fe60-c2b0-43fc-b66e-0de49ba93c91.png)
+    https://user-images.githubusercontent.com/15706462/158472110-94e1fe60-c2b0-43fc-b66e-0de49ba93c91.png
