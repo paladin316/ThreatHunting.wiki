@@ -254,3 +254,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158465178-d6a15504-e5b2-4f08-8891-78a3e45bca37.png)
     https://user-images.githubusercontent.com/15706462/158465178-d6a15504-e5b2-4f08-8891-78a3e45bca37.png
+
+25. **Filename**: splunk_sysmon_T1140_certutil.txt
+   
+    **Description**: Splunk query designed to find certutil activity used to decode/deobfuscate or to download an encoded malicious payload from a remote server
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158470627-f576d59b-8331-4785-9ece-b5773eeb1e72.png)
+    https://user-images.githubusercontent.com/15706462/158470627-f576d59b-8331-4785-9ece-b5773eeb1e72.png
