@@ -278,3 +278,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158486025-10ebb69e-bd0e-4ac7-a290-baba71ea4d8e.png)
     https://user-images.githubusercontent.com/15706462/158486025-10ebb69e-bd0e-4ac7-a290-baba71ea4d8e.png
+
+27. **Filename**: splunk_sysmon_T1096_esentutl.txt
+   
+    **Description**: Splunk query designed to find esentutl for defense evasion to perform credential dumping.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158486987-2375b51f-c328-4ed8-a019-ce45b057858a.png)
+    https://user-images.githubusercontent.com/15706462/158486987-2375b51f-c328-4ed8-a019-ce45b057858a.png
