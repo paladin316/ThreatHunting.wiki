@@ -237,3 +237,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158441050-08b79258-2fa1-4259-994c-c89436fc0de6.png)
     https://user-images.githubusercontent.com/15706462/158441050-08b79258-2fa1-4259-994c-c89436fc0de6.png
+
+23. **Filename**: splunk_sysmon_T1197_bitsadmin.txt
+   
+    **Description**: Splunk query designed to find bitsadmin activity to execute malicious payload.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158446588-c7f218dd-bf71-4e0c-b326-8d59de26c6da.png)
+    https://user-images.githubusercontent.com/15706462/158446588-c7f218dd-bf71-4e0c-b326-8d59de26c6da.png
