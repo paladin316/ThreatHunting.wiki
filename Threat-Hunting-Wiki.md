@@ -229,3 +229,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158422630-c1a83f76-f65a-46fb-86e1-c3f4e3e3c46a.png)
     https://user-images.githubusercontent.com/15706462/158422630-c1a83f76-f65a-46fb-86e1-c3f4e3e3c46a.png
+
+22. **Filename**: splunk_sysmon_T1191_cmstp.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution cmstp to execute malicious payload.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158441050-08b79258-2fa1-4259-994c-c89436fc0de6.png)
+    https://user-images.githubusercontent.com/15706462/158441050-08b79258-2fa1-4259-994c-c89436fc0de6.png
