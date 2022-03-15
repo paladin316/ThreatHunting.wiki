@@ -187,3 +187,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158402568-938a885f-5b34-4f47-8e12-2b62cc4d2330.png)
     https://user-images.githubusercontent.com/15706462/158402568-938a885f-5b34-4f47-8e12-2b62cc4d2330.png
+
+17. **Filename**: splunk_sysmon_T1218_pcalua.txt
+   
+    **Description**: Splunk query designed to find trusted developer utilities for proxy execution of malicious payloads
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158408605-e9dc6ce2-41ad-4973-995c-96efd4bc5457.png)
+    https://user-images.githubusercontent.com/15706462/158408605-e9dc6ce2-41ad-4973-995c-96efd4bc5457.png
