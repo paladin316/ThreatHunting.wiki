@@ -49,6 +49,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146420453-7faa56cb-bb63-4cb5-8420-84faab6f272d.png)
+   https://user-images.githubusercontent.com/15706462/146420453-7faa56cb-bb63-4cb5-8420-84faab6f272d.png
    [Example_Data-splunk_sysmon_lolbins_hunt_base_score.csv](https://github.com/paladin316/ThreatHunting/files/7729326/Example_Data-splunk_sysmon_lolbins_hunt_base_score.csv)
 
 
@@ -59,6 +60,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146420981-c8a69bca-7fa1-489d-a2c8-3c1bd93c9840.png)
+   https://user-images.githubusercontent.com/15706462/146420981-c8a69bca-7fa1-489d-a2c8-3c1bd93c9840.png
    [Example_Data-splunk_sysmon_lolbins_hunt_base_score_stats_by_computername.csv](https://github.com/paladin316/ThreatHunting/files/7729348/Example_Data-splunk_sysmon_lolbins_hunt_base_score_stats_by_computername.csv)
 
 
@@ -69,6 +71,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146421587-1bcb993d-2676-4ce8-9214-275eece26eed.png)
+   https://user-images.githubusercontent.com/15706462/146421587-1bcb993d-2676-4ce8-9214-275eece26eed.png
    [Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count.csv](https://github.com/paladin316/ThreatHunting/files/7729364/Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count.csv)
 
 
@@ -79,6 +82,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146422029-1f16a1f0-cb6b-428d-8795-a87f5edfdf49.png)
+   https://user-images.githubusercontent.com/15706462/146422029-1f16a1f0-cb6b-428d-8795-a87f5edfdf49.png
    [Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count_stats_by_computername.csv](https://github.com/paladin316/ThreatHunting/files/7729414/Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count_stats_by_computername.csv)
 
 
@@ -89,6 +93,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146422780-0dfd0833-bbab-4726-9627-cba696dc86e5.png)
+   https://user-images.githubusercontent.com/15706462/146422780-0dfd0833-bbab-4726-9627-cba696dc86e5.png
    [Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count_renamed_binaries.csv](https://github.com/paladin316/ThreatHunting/files/7729429/Example_Data-splunk_sysmon_lolbins_hunt_with_threat-count_renamed_binaries.csv)
 
 
@@ -98,6 +103,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/146610200-d10a94b0-c59b-4ecd-be85-9ee2693b593e.png)
+   https://user-images.githubusercontent.com/15706462/146610200-d10a94b0-c59b-4ecd-be85-9ee2693b593e.png
    [Example_Data-splunk_sysmon_malicious_powershell_hunt.csv](https://github.com/paladin316/ThreatHunting/files/7737856/Example_Data-splunk_sysmon_malicious_powershell_hunt.csv)
    
 
@@ -107,7 +113,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
 
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/158027852-a518ced6-654b-425a-8f33-60420d818d3a.png)
-   
+   https://user-images.githubusercontent.com/15706462/158027852-a518ced6-654b-425a-8f33-60420d818d3a.png
 
 8. **Filename**: splunk_sysmon_T1170_mshta.txt
    
@@ -115,7 +121,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
 
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/158031914-489d4a56-2621-4a06-98de-170149f2272b.png)
-
+   https://user-images.githubusercontent.com/15706462/158031914-489d4a56-2621-4a06-98de-170149f2272b.png
    
 9. **Filename**: splunk_sysmon_T1098_net_user_add.txt
    
@@ -123,6 +129,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
    Examples:
    ![image](https://user-images.githubusercontent.com/15706462/158031927-689a09b0-69da-426b-a829-450266770de8.png)
+   https://user-images.githubusercontent.com/15706462/158031927-689a09b0-69da-426b-a829-450266770de8.png
 
 10. **Filename**: splunk_sysmon_T1212_SilverTicket.txt
    
@@ -130,6 +137,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158032291-1ee06f71-7ab1-4994-be57-b116a55e947f.png)
+    https://user-images.githubusercontent.com/15706462/158032291-1ee06f71-7ab1-4994-be57-b116a55e947f.png
 
 11. **Filename**: splunk_sysmon_T1218.013_mavinject.txt
    
@@ -137,6 +145,7 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158065732-2bb71f3f-0190-465b-9cbe-f801d30e9a58.png)
+    https://user-images.githubusercontent.com/15706462/158065732-2bb71f3f-0190-465b-9cbe-f801d30e9a58.png
 
 12. **Filename**: splunk_sysmon_T1003.003_ntda.dit.txt
    
@@ -144,10 +153,20 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
    
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158066276-d5b0ddfb-a805-48fb-9f5f-e6273f2b4620.png)
+    https://user-images.githubusercontent.com/15706462/158066276-d5b0ddfb-a805-48fb-9f5f-e6273f2b4620.png
 
 13. **Filename**: splunk_sysmon_T1053_SchTasks.txt
    
     **Description**: Splunk query designed to find scheduled tasks creation or change of existing tasks
    
     Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png)
     https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png
+
+14. **Filename**: splunk_sysmon_T1076_Potential_RDP_Highjacking.txt
+   
+    **Description**: Splunk query designed to find potential RDP highjacking 
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158392669-41ef7fb7-e644-4ee3-82e7-53d3bea74c0c.png)
+    https://user-images.githubusercontent.com/15706462/158392669-41ef7fb7-e644-4ee3-82e7-53d3bea74c0c.png
