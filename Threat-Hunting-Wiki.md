@@ -204,3 +204,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158411458-4d6b49c1-6dc7-413a-96c1-0e00b5dccd4c.png)
     https://user-images.githubusercontent.com/15706462/158411458-4d6b49c1-6dc7-413a-96c1-0e00b5dccd4c.png
+
+19. **Filename**: splunk_sysmon_T1218_odbcconf.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution odbcconf to execute malicious payload. 
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158415770-5df2a42a-f084-4863-ab8c-ffcddd496026.png)
+    https://user-images.githubusercontent.com/15706462/158415770-5df2a42a-f084-4863-ab8c-ffcddd496026.png
