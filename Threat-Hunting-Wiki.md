@@ -286,3 +286,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158486987-2375b51f-c328-4ed8-a019-ce45b057858a.png)
     https://user-images.githubusercontent.com/15706462/158486987-2375b51f-c328-4ed8-a019-ce45b057858a.png
+
+28. **Filename**: splunk_sysmon_T1218_Register_cimprovider.txt
+   
+    **Description**: Splunk query designed to find Register_cimprovider activity loading a malicious DLL.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158487802-5ea16f14-d6b0-4d3c-903c-92b399cc4f78.png)
+    https://user-images.githubusercontent.com/15706462/158487802-5ea16f14-d6b0-4d3c-903c-92b399cc4f78.png
