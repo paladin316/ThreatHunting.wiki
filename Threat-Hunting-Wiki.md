@@ -220,3 +220,12 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158420482-981f1975-84bb-4c09-a4d1-e436783761a6.png)
     https://user-images.githubusercontent.com/15706462/158420482-981f1975-84bb-4c09-a4d1-e436783761a6.png
+
+
+21. **Filename**: splunk_sysmon_T1098_net_user_add.txt
+   
+    **Description**: Splunk query designed to find net user add activity to create persistence via account creation to maintain access.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158422630-c1a83f76-f65a-46fb-86e1-c3f4e3e3c46a.png)
+    https://user-images.githubusercontent.com/15706462/158422630-c1a83f76-f65a-46fb-86e1-c3f4e3e3c46a.png
