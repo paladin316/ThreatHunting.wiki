@@ -245,3 +245,12 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158446588-c7f218dd-bf71-4e0c-b326-8d59de26c6da.png)
     https://user-images.githubusercontent.com/15706462/158446588-c7f218dd-bf71-4e0c-b326-8d59de26c6da.png
+
+24. **Filename**: splunk_sysmon_T1196_control.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution control.exe which handles execution of Control Panel items 
+    to execute malicious payload.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158465178-d6a15504-e5b2-4f08-8891-78a3e45bca37.png)
+    https://user-images.githubusercontent.com/15706462/158465178-d6a15504-e5b2-4f08-8891-78a3e45bca37.png
