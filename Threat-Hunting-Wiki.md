@@ -178,3 +178,12 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158398521-f4fd3c75-dc5f-44e6-bfcc-d6a1fb6f5c75.png)
     https://user-images.githubusercontent.com/15706462/158398521-f4fd3c75-dc5f-44e6-bfcc-d6a1fb6f5c75.png
+
+
+16. **Filename**: splunk_sysmon_T1218_pcalua.txt
+   
+    **Description**: Splunk query designed to find indirect command execution via program compatibility assistant (pcalua.exe)
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158402568-938a885f-5b34-4f47-8e12-2b62cc4d2330.png)
+    https://user-images.githubusercontent.com/15706462/158402568-938a885f-5b34-4f47-8e12-2b62cc4d2330.png
