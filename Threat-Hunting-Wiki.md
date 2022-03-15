@@ -195,3 +195,12 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158408605-e9dc6ce2-41ad-4973-995c-96efd4bc5457.png)
     https://user-images.githubusercontent.com/15706462/158408605-e9dc6ce2-41ad-4973-995c-96efd4bc5457.png
+
+18. **Filename**: splunk_sysmon_T1117_regsvr32.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution with Squiblydoo to load a COM scriptlet to execute a 
+    malicious payload. 
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158411458-4d6b49c1-6dc7-413a-96c1-0e00b5dccd4c.png)
+    https://user-images.githubusercontent.com/15706462/158411458-4d6b49c1-6dc7-413a-96c1-0e00b5dccd4c.png
