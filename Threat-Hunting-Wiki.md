@@ -163,10 +163,18 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     ![image](https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png)
     https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png
 
-14. **Filename**: splunk_sysmon_T1076_Potential_RDP_Highjacking.txt
+14. **Filename**: splunk_sysmon_T1076_Potential_RDP_Hijacking.txt
    
-    **Description**: Splunk query designed to find potential RDP highjacking 
+    **Description**: Splunk query designed to find potential RDP hijacking 
    
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158392669-41ef7fb7-e644-4ee3-82e7-53d3bea74c0c.png)
     https://user-images.githubusercontent.com/15706462/158392669-41ef7fb7-e644-4ee3-82e7-53d3bea74c0c.png
+
+15. **Filename**: splunk_sysmon_T1034_Findstr.txt
+   
+    **Description**: Splunk query designed to identify where command findstr is used to search for files names containing password or admin
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158398521-f4fd3c75-dc5f-44e6-bfcc-d6a1fb6f5c75.png)
+    https://user-images.githubusercontent.com/15706462/158398521-f4fd3c75-dc5f-44e6-bfcc-d6a1fb6f5c75.png
