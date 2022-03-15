@@ -270,3 +270,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158472110-94e1fe60-c2b0-43fc-b66e-0de49ba93c91.png)
     https://user-images.githubusercontent.com/15706462/158472110-94e1fe60-c2b0-43fc-b66e-0de49ba93c91.png
+
+27. **Filename**: splunk_sysmon_T1218_InfDefaultInstall.txt
+   
+    **Description**: Splunk query designed to find signed binary proxy execution InfDefaultInstall for INF files containing embedded payloads for malicious execution.
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/158486025-10ebb69e-bd0e-4ac7-a290-baba71ea4d8e.png)
+    https://user-images.githubusercontent.com/15706462/158486025-10ebb69e-bd0e-4ac7-a290-baba71ea4d8e.png
