@@ -150,4 +150,4 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     **Description**: Splunk query designed to find scheduled tasks creation or change of existing tasks
    
     Examples:
-    ![image](https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png)
+    https://user-images.githubusercontent.com/15706462/158067339-4adfb7bb-f4a8-482e-8fd9-538ae24ad407.png
