@@ -294,3 +294,11 @@ Base score + Each MITRE Technique Score X The number of occurences for each even
     Examples:
     ![image](https://user-images.githubusercontent.com/15706462/158487802-5ea16f14-d6b0-4d3c-903c-92b399cc4f78.png)
     https://user-images.githubusercontent.com/15706462/158487802-5ea16f14-d6b0-4d3c-903c-92b399cc4f78.png
+
+28. **Filename**: splunk_sysmon_Possible_Conti_Ransomware_Activity.txt
+   
+    **Description**: Splunk query designed to find possible Conti activity. The TTPs used to build this query were pulled from @DISREL github page https://github.com/DISREL/Conti-Leaked-Playbook-TTPs/blob/main/Conti-Leaked-Playbook-TTPs.pdf. The goal for this hunt is to run it over a period of time (1hr, 3hrs, 12hrs, 24hrs,1 day,7days, etc...) to monitor host scores that bubble up to the top. The higher the score and the number of TTPs hit can be a good indication its Conti Ransomware Group, but since these are LOLBINs it could be another threat actor/group. Filtering out known good and understanding your environment will ensure higher confidence in identifying badness within your environment. 
+   
+    Examples:
+    ![image](https://user-images.githubusercontent.com/15706462/159347842-a1391ecd-1eba-4e6b-acaa-01a4545184f6.png)
+    https://user-images.githubusercontent.com/15706462/159347842-a1391ecd-1eba-4e6b-acaa-01a4545184f6.png
